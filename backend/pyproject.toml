@@ -1,0 +1,22 @@
+[project]
+name = "rag-backend"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "python-multipart",
+    "pydantic",
+    "sqlalchemy",
+    "psycopg2-binary",
+    "pgvector",
+    "sentence-transformers",
+    "pypdf",
+    "pdfplumber",
+    "requests",
+    "python-dotenv",
+    "numpy",
+    "tiktoken",
+    "langchain",
+    "langchain-community"
+]
+requires-python = ">=3.10"
